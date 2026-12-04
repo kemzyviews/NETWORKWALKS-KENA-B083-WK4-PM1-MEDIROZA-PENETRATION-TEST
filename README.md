@@ -56,11 +56,17 @@ Files retrieved: 3 encrypted PDF pathology reports (patient_report_1.pdf, patien
 
 ### Screenshots
 ![File 1 cracked - 123456](./M2-file1-cracked-123456.png)
+
 ![File 2 hash extracted](./M2-file2-hash-extracted.png)
+
 ![File 2 cracked - password](./M2-file2-cracked-password.png)
+
 ![File 2 unlocked content](./M2-file2-unlocked-content.png)
+
 ![File 3 hash extracted](./M2-file3-hash-extracted.png)
+
 ![File 3 cracked - password](./M2-file3-cracked-password.png)
+
 ![File 3 unlocked content](./M2-file3-unlocked-content.png)
 
 Objective: Crack the encryption on all 3 retrieved files.
